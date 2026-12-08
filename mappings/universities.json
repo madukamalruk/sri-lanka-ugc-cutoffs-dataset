@@ -1,0 +1,39 @@
+{
+  "description": "Canonical university normalization rules for Sri Lankan UGC Cut-off PDFs (2016/17-2025/26). Raw PDF labels are always preserved in `university_raw`.",
+  "raw_to_canonical": {
+    "Eastern University - Trincomalee Campus": "Trincomalee Campus, Eastern University, Sri Lanka",
+    "Eastern University -Trincomalee Campus": "Trincomalee Campus, Eastern University, Sri Lanka",
+    "Trincomalee Campus, Eastern University, Sri Lanka": "Trincomalee Campus, Eastern University, Sri Lanka",
+    "Eastern University, Sri Lanka": "Eastern University, Sri Lanka",
+    "Gampaha Wickramaarachchi Ayurveda Institute": "Gampaha Wickramarachchi University of Indigenous Medicine, Sri Lanka",
+    "Gampaha Wickramarachchi University of Indigenous Medicine, Sri Lanka": "Gampaha Wickramarachchi University of Indigenous Medicine, Sri Lanka",
+    "The Gampaha Wickramarachchi University of Indigenous Medicine, Sri Lanka": "Gampaha Wickramarachchi University of Indigenous Medicine, Sri Lanka",
+    "Institute of Indigenous Medicine": "Institute of Indigenous Medicine",
+    "Rajarata University of Sri Lanka": "Rajarata University of Sri Lanka",
+    "Ramanathan Academy of Fine Arts": "Ramanathan Academy of Fine Arts",
+    "Sabaragamuwa University of Sri Lanka": "Sabaragamuwa University of Sri Lanka",
+    "University of Sabaragamuwa": "Sabaragamuwa University of Sri Lanka",
+    "South Eastern University of Sri Lanka": "South Eastern University of Sri Lanka",
+    "Swami Vipulananda Institute of Aesthetic Studies": "Swami Vipulananda Institute of Aesthetic Studies",
+    "University of Colombo": "University of Colombo",
+    "University of Colomobo": "University of Colombo",
+    "University of Colombo - Sri Palee Campus": "University of Colombo - Sri Palee Campus",
+    "University of Colombo School of Computing": "University of Colombo School of Computing",
+    "University of Jaffna": "University of Jaffna",
+    "University of Jaffna - Vavuniya Campus": "University of Vavuniya, Sri Lanka",
+    "University of Vavuniya, Sri Lanka": "University of Vavuniya, Sri Lanka",
+    "University of Jayewardenepura": "University of Sri Jayewardenepura",
+    "University of Sri Jayewardenepura": "University of Sri Jayewardenepura",
+    "University of Kelaniya": "University of Kelaniya",
+    "University of Moratuwa": "University of Moratuwa",
+    "University of Peradeniya": "University of Peradeniya",
+    "University of Ruhuna": "University of Ruhuna",
+    "University of the Visual & Performing Arts": "University of the Visual & Performing Arts",
+    "Uva Wellassa University of Sri Lanka": "Uva Wellassa University of Sri Lanka",
+    "Wayamba University of Sri Lanka": "Wayamba University of Sri Lanka"
+  },
+  "notes": [
+    "Fixes PDF typos such as 'University of Colomobo' (University of Colombo), 'University of Jayewardenepura' (University of Sri Jayewardenepura), and extra spaces.",
+    "Unifies institutional name transitions ('University of Jaffna - Vavuniya Campus' -> 'University of Vavuniya, Sri Lanka'; 'Gampaha Wickramaarachchi Ayurveda Institute' -> 'Gampaha Wickramarachchi University of Indigenous Medicine, Sri Lanka'; 'Eastern University - Trincomalee Campus' -> 'Trincomalee Campus, Eastern University, Sri Lanka') for longitudinal continuity while preserving exact historical text in `university_raw`."
+  ]
+}

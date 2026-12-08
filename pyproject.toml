@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sri-lanka-ugc-cutoffs"
+version = "1.0.0"
+description = "Reproducible, ML-ready dataset and extraction pipeline for official Sri Lankan UGC University Admission Z-score cut-offs (2016/17-2025/26)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "pandas>=2.2.0",
+    "pyarrow>=16.0.0",
+    "pydantic>=2.7.0",
+    "jsonschema>=4.22.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
